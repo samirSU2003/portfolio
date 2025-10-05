@@ -12,10 +12,11 @@ const Contact = () => {
 
     emailjs
       .sendForm(
-        "service_avuzxqd",  // Replace with your EmailJS Service ID
-        "template_kx4stcd",  // Replace with your EmailJS Template ID
-        form.current,
-        "RAFm2lXvPkL-V_8cO"  // Replace with your EmailJS Public Key
+
+import.meta.env.VITE_EMAILJS_SERVICE_ID, // Service ID
+    import.meta.env.VITE_EMAILJS_TEMPLATE_ID, // Template ID
+    form.current,
+    import.meta.env.VITE_EMAILJS_PUBLIC_KEY 
       )
       .then(
         () => {
